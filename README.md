@@ -33,7 +33,7 @@ tar -xzf edr-release.tar.gz
 ## 3. 사용
 
 - 바탕화면의 **Event Data Recorder(EDR)** 아이콘: 상태, 녹화, 설정
-- **EDR 패널** 아이콘: 계측 화면만 보기
+- **패널 보기** 버튼: 계측 화면을 전체화면으로 표시. 왼쪽 위 **EDR** 을 세 번 누르면 메뉴(상태·녹화·설정)
 - 휴대폰이나 PC: `http://<라즈베리파이 주소>:8080/`
 - 설정을 바꿀 때 PIN 을 물으면: `sudo cat /etc/can-edr/ui.pin`
 - CAN 속도는 설정 화면에서 바꿉니다.
